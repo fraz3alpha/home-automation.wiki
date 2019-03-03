@@ -6,6 +6,8 @@ Pressing and holding the button for around 5 seconds reboots the plug between on
 
 Holding the button in to switch between these two modes will restart the microcontroller, and you can hear the relay clicking off and on (or is it on and off?).
 
+This page might be useful for someone who has worked out how the API works: https://github.com/codetheweb/tuyapi
+
 ## Access Point Configuration
 
 The access point comes up with a name like "SmartLife-3C68" (in my example). I assume this takes part of the MAC address of the ESP.
