@@ -1,0 +1,25 @@
+I am using the UK 3pin plug version of this type of device.
+
+This plug has one of these modules in: https://electronics.stackexchange.com/questions/404875/im-trying-to-identify-this-wifi-microcontroller-without-any-luck/404895 . It has an ESP8285 on it, and 11 pins are brought out of the edge of the card where they are soldered onto the main board.
+
+The mainboard contains the following major functional parts:
+
+- 10A @ 140V relay (BJ-SS-105LMF), with a 5v DC coil.
+- Blue/Red bi-colour LED
+- momentary tactile push button
+- 1mOhm sense resistor on the Neutral pin for current sensing.
+
+The ES8285 module appears to have the following pins available, with apparent uses:
+
+- 3.3v
+- Gnd
+- RX
+- TX
+- RST
+- ADC
+- 04
+- 05
+- 12
+- 13
+- 14 (relay)
+
