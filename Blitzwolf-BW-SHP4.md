@@ -14,13 +14,14 @@ The ES8285 module appears to have the following pins available, with apparent us
 
 - 3.3v
 - Gnd
-- RX
-- TX
+- RX (button)
+- TX (blue LED)
 - RST
 - ADC
-- 04 (current sense - CF | power)
-- 05 (current sense - CF1 | current/voltage)
-- 12
+- 04 (current sense - CF | power pulse)
+- 05 (current sense - CF1 | current/voltage pulse)
+- 12 (current sense - SEL | current 0 /voltage 1)
 - 13 (red LED)
 - 14 (relay)
 
+Looks like they've packed them all in there.
