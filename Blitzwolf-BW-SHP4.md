@@ -18,9 +18,9 @@ The ES8285 module appears to have the following pins available, with apparent us
 - TX
 - RST
 - ADC
-- 04
-- 05
+- 04 (current sense - CF | power)
+- 05 (current sense - CF1 | current/voltage)
 - 12
-- 13
+- 13 (red LED)
 - 14 (relay)
 
