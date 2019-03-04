@@ -8,6 +8,7 @@ The mainboard contains the following major functional parts:
 - Blue/Red bi-colour LED
 - momentary tactile push button
 - 1mOhm sense resistor on the Neutral pin for current sensing.
+- [HLW8012](https://github.com/xoseperez/hlw8012) power sensing IC (connected to the 1mOhm resistor above)
 
 The ES8285 module appears to have the following pins available, with apparent uses:
 
